@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hardware Maker Sim — ハードウェア製品開発シミュレーター</title>
+  <meta name="description" content="An interactive simulator for learning hardware product development, from design and prototyping to testing and manufacturing.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand" data-act="newGame" title="最初からやり直す">🔧 <b>Hardware Maker Sim</b></div>
+    <div id="stats" class="stats"></div>
+  </header>
+  <ol id="stepper" class="stepper"></ol>
+  <div class="layout">
+    <main id="main" class="card main"></main>
+    <aside class="sidecol">
+      <div id="side"></div>
+      <div id="learn"></div>
+    </aside>
+  </div>
+  <footer>Hardware Maker Sim · 進行状況はブラウザに自動保存されます · <a href="#" data-act="newGame">新しいゲーム</a></footer>
+  <div id="modal" class="modal" hidden></div>
+  <noscript>このシミュレーターを遊ぶには JavaScript を有効にしてください。</noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
