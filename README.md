@@ -28,12 +28,11 @@ python3 -m http.server 8000
 # http://localhost:8000 を開く
 ```
 
-## GitHub Pages で公開する
+## GitHub Pages
 
-- **方法A (ブランチから公開)**: Settings → Pages → Source を「Deploy from a branch」にし、`main` / `(root)` を選択。
-- **方法B (Actions)**: Settings → Pages → Source を「GitHub Actions」にすると、`main` への push で `.github/workflows/pages.yml` が自動デプロイします。
+公開URL: **https://rsasaki0109.github.io/HardwareMakerSim/**
 
-公開URL: `https://<user>.github.io/<repo>/`
+サイトは `gh-pages` ブランチから配信されます。`main` に push すると `.github/workflows/pages.yml` が `main` の内容を `gh-pages` に反映し、数分でサイトが更新されます。
 
 ## 構成
 
